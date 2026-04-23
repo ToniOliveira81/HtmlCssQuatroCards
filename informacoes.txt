@@ -1,0 +1,90 @@
+Reliable, efficient delivery
+  Powered by Technology - cor #494b5a
+
+Entrega confiável e eficiente
+  Alimentado por tecnologia (Em negrito / bold)
+---------------------------------------------------------------------------------------------
+  Our Artificial Intelligence powered tools use millions of project data points 
+  to ensure that your project is successful
+  cor - #a9a8ad
+
+  Nossas ferramentas são alimentadas por Inteligência Artificial usam milhões de pontos de dados de projetos
+  para garantir que seu projeto seja bem-sucedido
+---------------------------------------------------------------------------------------------
+  Supervisor
+  Monitors activity to identify project roadblocks
+
+  Supervisor
+  Monitora a atividade para identificar obstáculos no projeto
+----------------------------------------------------------------------------------------------
+  Team Builder
+  Scans our talent network to create the optimal team for your project
+
+  Equipe de Construtores
+  Verifica nossa rede de talentos para criar a equipe ideal para o seu projeto
+----------------------------------------------------------------------------------------------
+  Karma
+  Regularly evaluates our talent to ensure quality
+
+  Carma
+  Avalia regularmente o nosso talento para garantir a qualidade
+---------------------------------------------------------------------------------------------
+  Calculator
+  Uses data from past projects to provide better delivery estimates
+
+  Calculadora
+  Usa dados de projetos anteriores para fornecer melhores estimativas de entrega
+---------------------------------------------------------------------------------------------
+STYLE:
+Os designs foram criados nas seguintes larguras:
+
+- Mobile: 375px
+- Desktop: 1440px
+
+---------------------------------------------------------------------------------------------
+Cores
+
+body - #fafafa
+cards - #ffffff
+card1 border - #42d2d3
+card2 border - #e7545a
+card3 border - #f8ad50
+card4 border - #93ceff
+
+### Primary
+- Red: hsl(0, 78%, 62%)
+- Cyan: hsl(180, 62%, 55%)
+- Orange: hsl(34, 97%, 64%)
+- Blue: hsl(212, 86%, 64%)
+
+### Neutral
+- Very Dark Blue: hsl(234, 12%, 34%)
+- Grayish Blue: hsl(229, 6%, 66%)
+- Very Light Gray: hsl(0, 0%, 98%)
+
+https://convertingcolors.com/
+----------------------------------------------------------------------------------------------
+Typography
+
+### Body Copy
+- Font size: 15px
+
+### Fonts
+- Family: [Poppins](https://fonts.google.com/specimen/Poppins)
+- Weights: 200, 400, 600
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap');
+</style>
+
+font-family: 'Poppins', sans-serif;
+
+----------------------------------------------------------------------------------------------
+
+TUTORIAIS
+https://br.godaddy.com/blog/border-css-estilos-de-borda-para-usar-no-seu-site/
+https://guilhermemuller.com.br/ead/html-css-na-pratica/margens-bordas-box-model
+https://blog.betrybe.com/css/css-border/
+https://tableless.github.io/iniciantes/manual/css/float-clear.html
+
+
